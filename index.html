@@ -1,0 +1,194 @@
+<body>
+
+<header>
+
+    <nav class="navbar">
+
+
+        <div class="logo">
+            Elegance Gallery
+        </div>
+        <link rel="stylesheet" href="style.css">
+
+        <ul>
+            <li><a href="#">Home</a></li>
+            <li><a href="#">Collections</a></li>
+            <li><a href="#">Artists</a></li>
+            <li><a href="#">About</a></li>
+            <li><a href="#">Contact</a></li>
+        </ul>
+
+    </nav>
+
+</header>
+
+
+<section class="hero">
+
+    <div class="hero-content">
+
+        <h1>Capturing Timeless Moments</h1>
+
+        <p>
+            Discover breathtaking photography from around the world.
+            Every image tells a story waiting to be explored.
+        </p>
+
+        <button>Explore Gallery</button>
+
+    </div>
+
+</section>
+
+
+<section class="gallery-title">
+
+    <span class="subtitle">Luxury Photography</span>
+
+    <h2>Featured Collections</h2>
+
+    <p>
+        Discover stunning landscapes, vibrant cities, and breathtaking wildlife
+        from talented photographers around the world.
+    </p>
+
+</section>
+
+<div class="buttons">
+
+<button onclick="filterSelection('all')">All</button>
+
+<button onclick="filterSelection('nature')">Nature</button>
+
+<button onclick="filterSelection('city')">City</button>
+
+<button onclick="filterSelection('animals')">Animals</button>
+
+</div>
+
+
+<div class="gallery">
+
+    <div class="image nature">
+        <img src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=800" alt="Mountain View" onclick="openLightbox(0)">
+
+        <div class="overlay">
+            <span class="tag">Nature</span>
+            <h3>Mountain Escape</h3>
+            <p>Swiss Alps</p>
+        </div>
+    </div>
+
+    <div class="image city">
+        <img src="https://images.unsplash.com/photo-1477959858617-67f85cf4f1df?w=800" alt="City" onclick="openLightbox(1)">
+
+        <div class="overlay">
+            <span class="tag">City</span>
+            <h3>Urban Skyline</h3>
+            <p>New York</p>
+        </div>
+    </div>
+
+    <div class="image animals">
+        <img src="https://images.unsplash.com/photo-1546182990-dffeafbe841d?w=800" alt="Lion" onclick="openLightbox(2)">
+
+        <div class="overlay">
+            <span class="tag">Wildlife</span>
+            <h3>King of the Jungle</h3>
+            <p>African Safari</p>
+        </div>
+    </div>
+
+    <div class="image nature">
+        <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=800" alt="Forest" onclick="openLightbox(3)">
+
+        <div class="overlay">
+            <span class="tag">Nature</span>
+            <h3>Green Forest</h3>
+            <p>Morning Light</p>
+        </div>
+    </div>
+
+    <div class="image city">
+        <img src="https://images.unsplash.com/photo-1494526585095-c41746248156?w=800" alt="Street" onclick="openLightbox(4)">
+
+        <div class="overlay">
+            <span class="tag">City</span>
+            <h3>Night Streets</h3>
+            <p>Tokyo</p>
+        </div>
+    </div>
+
+    <div class="image animals">
+        <img src="https://images.unsplash.com/photo-1517849845537-4d257902454a?w=800" alt="Wolf" onclick="openLightbox(5)">
+
+        <div class="overlay">
+            <span class="tag">Wildlife</span>
+            <h3>Silent Hunter</h3>
+            <p>Snow Forest</p>
+        </div>
+    </div>
+
+</div>
+
+
+<section class="stats">
+
+<div>
+<h2>500+</h2>
+<p>Photographs</p>
+</div>
+
+<div>
+<h2>80+</h2>
+<p>Collections</p>
+</div>
+
+<div>
+<h2>25K</h2>
+<p>Visitors</p>
+</div>
+
+<div>
+<h2>50+</h2>
+<p>Awards</p>
+</div>
+
+</section>
+
+<section class="newsletter">
+
+<h2>Stay Inspired</h2>
+
+<p>Subscribe to receive our latest collections.</p>
+
+<input type="email" placeholder="Enter your email">
+
+<button>Subscribe</button>
+
+</section>
+
+
+<footer>
+
+<p>© 2026 Elegance Gallery | Designed with ❤️</p>
+
+</footer>
+
+
+<!-- Lightbox -->
+
+<div id="lightbox">
+
+<span class="close" onclick="closeLightbox()">&times;</span>
+
+<button class="prev" onclick="changeSlide(-1)">❮</button>
+
+<img id="lightbox-img">
+
+<button class="next" onclick="changeSlide(1)">❯</button>
+
+</div>
+        <script src="script.js"></script>
+
+</body>
